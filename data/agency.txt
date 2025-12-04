@@ -1,0 +1,127 @@
+agency_id,agency_name,agency_url,agency_timezone,agency_lang
+1,Südwestdeutsche Verkehrs-AG,https://www.bahn.de,Europe/Berlin,de
+10,Daadetalbahn,https://www.bahn.de,Europe/Berlin,de
+100,DB Fernverkehr AG,https://www.bahn.de,Europe/Berlin,de
+101,DB Regio AG S-Bahn Rhein-Main,https://www.bahn.de,Europe/Berlin,de
+102,Süd-Thüringen-Bahn,https://www.bahn.de,Europe/Berlin,de
+103,DB Regio AG Bayern,https://www.bahn.de,Europe/Berlin,de
+104,MAV,https://www.bahn.de,Europe/Berlin,de
+105,Bodensee-Oberschwaben-Verkehrsverbund,https://www.bahn.de,Europe/Berlin,de
+106,Bentheimer Eisenbahn,https://www.bahn.de,Europe/Berlin,de
+107,City-Bahn Chemnitz,https://www.bahn.de,Europe/Berlin,de
+108,SDG Sächsische Dampfeisenbahngesellschaft mbH,https://www.bahn.de,Europe/Berlin,de
+109,trilex - Die Länderbahn GmbH DLB,https://www.bahn.de,Europe/Berlin,de
+11,DB Regio AG Mitte,https://www.bahn.de,Europe/Berlin,de
+110,Nordbahn Eisenbahngesellschaft,https://www.bahn.de,Europe/Berlin,de
+111,NordWestBahn,https://www.bahn.de,Europe/Berlin,de
+112,Eurobahn,https://www.bahn.de,Europe/Berlin,de
+113,NEB Niederbarnimer Eisenbahn,https://www.bahn.de,Europe/Berlin,de
+114,DB-Nahverkehr,https://www.bahn.de,Europe/Berlin,de
+115,SBB,https://www.bahn.de,Europe/Berlin,de
+116,SÜWEX,https://www.bahn.de,Europe/Berlin,de
+117,FlixTrain,https://www.bahn.de,Europe/Berlin,de
+118,Start GmbH,https://www.bahn.de,Europe/Berlin,de
+119,vogtlandbahn - Die Länderbahn GmbH DLB,https://www.bahn.de,Europe/Berlin,de
+12,Delmenhorst-Harpstedter Eisenbahnhfreunde e.V,https://www.bahn.de,Europe/Berlin,de
+120,Go-Ahead Verkehrsgesellschaft Deutschland mbH,https://www.bahn.de,Europe/Berlin,de
+121,Bayerische Regiobahn,https://www.bahn.de,Europe/Berlin,de
+122,cantus Verkehrsgesellschaft,https://www.bahn.de,Europe/Berlin,de
+123,Bayerische Oberlandbahn,https://www.bahn.de,Europe/Berlin,de
+124,SNCF,https://www.bahn.de,Europe/Berlin,de
+125,DB Regio AG Mitte Region Hessen,https://www.bahn.de,Europe/Berlin,de
+126,MittelrheinBahn (Trans Regio),https://www.bahn.de,Europe/Berlin,de
+13,Sächsisch-Oberlausitzer Eisenbahngesellschaft,https://www.bahn.de,Europe/Berlin,de
+14,alex - Die Länderbahn GmbH DLB,https://www.bahn.de,Europe/Berlin,de
+15,EVB ELBE-WESER GmbH,https://www.bahn.de,Europe/Berlin,de
+16,KVG M,https://www.bahn.de,Europe/Berlin,de
+17,SWEG Bahn Stuttgart,https://www.bahn.de,Europe/Berlin,de
+18,Museumsbahn,https://www.bahn.de,Europe/Berlin,de
+19,Hanseatische Eisenbahn GmbH,https://www.bahn.de,Europe/Berlin,de
+2,Harzer Schmalspurbahnen,https://www.bahn.de,Europe/Berlin,de
+20,Abellio Rail Mitteldeutschland GmbH,https://www.bahn.de,Europe/Berlin,de
+21,WestfalenBahn,https://www.bahn.de,Europe/Berlin,de
+22,Verkehrsverbund Rhein-Neckar,https://www.bahn.de,Europe/Berlin,de
+23,DB RegioNetz Verkehrs GmbH Westfrankenbahn,https://www.bahn.de,Europe/Berlin,de
+24,DB Regio AG Nord,https://www.bahn.de,Europe/Berlin,de
+25,Mitteldeutsche Regiobahn,https://www.bahn.de,Europe/Berlin,de
+26,Österreichische Bundesbahnen,https://www.bahn.de,Europe/Berlin,de
+27,DB RegioNetz Verkehrs GmbH Südostbayernbahn,https://www.bahn.de,Europe/Berlin,de
+28,Arriva Danmark,https://www.bahn.de,Europe/Berlin,de
+29,DB RegioNetz Verkehrs GmbH Erzgebirgsbahn,https://www.bahn.de,Europe/Berlin,de
+3,Kandertalbahn,https://www.bahn.de,Europe/Berlin,de
+30,Ostdeutsche Eisenbahn GmbH,https://www.bahn.de,Europe/Berlin,de
+31,DB Regio AG NRW,https://www.bahn.de,Europe/Berlin,de
+32,Meridian,https://www.bahn.de,Europe/Berlin,de
+33,DB RegioNetz Verkehrs GmbH Kurhessenbahn,https://www.bahn.de,Europe/Berlin,de
+34,Verkehrsverbund Stuttgart,https://www.bahn.de,Europe/Berlin,de
+35,waldbahn - Die Länderbahn GmbH DLB,https://www.bahn.de,Europe/Berlin,de
+36,S-Bahn Hamburg,https://www.bahn.de,Europe/Berlin,de
+37,Süd-Thüringen-Bahn Express,https://www.bahn.de,Europe/Berlin,de
+38,erixx,https://www.bahn.de,Europe/Berlin,de
+39,vlexx,https://www.bahn.de,Europe/Berlin,de
+4,oberpfalz-express - Die Länderbahn GmbH DLB,https://www.bahn.de,Europe/Berlin,de
+40,agilis,https://www.bahn.de,Europe/Berlin,de
+41,Chiemgauer Lokalbahn,https://www.bahn.de,Europe/Berlin,de
+42,DB Regio AG Südost,https://www.bahn.de,Europe/Berlin,de
+43,Rurtalbahn,https://www.bahn.de,Europe/Berlin,de
+44,Stadtbus Kulmbach GmbH,https://www.bahn.de,Europe/Berlin,de
+45,S Bahn Berlin GmbH,https://www.bahn.de,Europe/Berlin,de
+46,Pressnitztalbahn,https://www.bahn.de,Europe/Berlin,de
+47,Heilbronner Nahverkehr,https://www.bahn.de,Europe/Berlin,de
+48,Regionalverkehre Start Unterelbe mbH,https://www.bahn.de,Europe/Berlin,de
+49,Erfurter Bahn Express,https://www.bahn.de,Europe/Berlin,de
+5,Berchtesgadener Land Bahn,https://www.bahn.de,Europe/Berlin,de
+50,Rhenus Veniro,https://www.bahn.de,Europe/Berlin,de
+51,Erfurter Bahn,https://www.bahn.de,Europe/Berlin,de
+52,Bayerische Zugspitzbahn,https://www.bahn.de,Europe/Berlin,de
+53,Verkehrsverbund Oberelbe,https://www.bahn.de,Europe/Berlin,de
+54,Albtal-Verkehrs-Gesellschaft,https://www.bahn.de,Europe/Berlin,de
+55,Freiberger Eisenbahngesellschaft,https://www.bahn.de,Europe/Berlin,de
+56,National Express,https://www.bahn.de,Europe/Berlin,de
+57,Öchsle-Bahn-Betriebsgesellschaft mbH,https://www.bahn.de,Europe/Berlin,de
+58,Ceske Drahy,https://www.bahn.de,Europe/Berlin,de
+59,Parkeisenbahnen,https://www.bahn.de,Europe/Berlin,de
+6,SNCB,https://www.bahn.de,Europe/Berlin,de
+60,Hessische Landesbahn GmbH,https://www.bahn.de,Europe/Berlin,de
+61,ZVON Oberlausitz-Niederschlesien,https://www.bahn.de,Europe/Berlin,de
+62,Mansfelder Bergwerksbahn,https://www.bahn.de,Europe/Berlin,de
+63,Nahreisezug,https://www.bahn.de,Europe/Berlin,de
+64,SBB GmbH,https://www.bahn.de,Europe/Berlin,de
+65,VIAS GmbH,https://www.bahn.de,Europe/Berlin,de
+66,REGIOBAHN,https://www.bahn.de,Europe/Berlin,de
+67,THURBO,https://www.bahn.de,Europe/Berlin,de
+68,Bodensee-Oberschwaben-Bahn,https://www.bahn.de,Europe/Berlin,de
+69,Karlsruher Verkehrsverbund,https://www.bahn.de,Europe/Berlin,de
+7,Mainschleifenbahn,https://www.bahn.de,Europe/Berlin,de
+70,enno,https://www.bahn.de,Europe/Berlin,de
+71,DB ZugBus Regionalverkehr Alb-Bodensee,https://www.bahn.de,Europe/Berlin,de
+72,Kasbachtalbahn,https://www.bahn.de,Europe/Berlin,de
+73,Mecklenburgische Bäderbahn Molli,https://www.bahn.de,Europe/Berlin,de
+74,RheinRuhrBahn,https://www.bahn.de,Europe/Berlin,de
+75,AKN Eisenbahn AG,https://www.bahn.de,Europe/Berlin,de
+76,Go-Ahead Baden-Württemberg GmbH,https://www.bahn.de,Europe/Berlin,de
+77,VIAS Rail GmbH,https://www.bahn.de,Europe/Berlin,de
+78,Regionalverkehre Start Deutschland GmbH,https://www.bahn.de,Europe/Berlin,de
+79,Go-Ahead Bayern GmbH,https://www.bahn.de,Europe/Berlin,de
+8,Erfurter Verkehrsbetriebe AG,https://www.bahn.de,Europe/Berlin,de
+80,AUTOZUG Sylt,https://www.bahn.de,Europe/Berlin,de
+81,Gesellschaft zur Förderung des ÖPNV Regensburg,https://www.bahn.de,Europe/Berlin,de
+82,DB RegioNetz Verkehrs GmbH Oberweisbacher Berg+Schwarzatalb,https://www.bahn.de,Europe/Berlin,de
+83,DB Regio AG Baden-Württemberg,https://www.bahn.de,Europe/Berlin,de
+84,oberpfalzbahn - Die Länderbahn GmbH DLB,https://www.bahn.de,Europe/Berlin,de
+85,Dessauer Verkehrsgesellschaft,https://www.bahn.de,Europe/Berlin,de
+86,Schwäbische Alb-Bahn,https://www.bahn.de,Europe/Berlin,de
+87,Cargo Logistik Rail Service,https://www.bahn.de,Europe/Berlin,de
+88,Norddeutsche Eisenbahn Gesellschaft,https://www.bahn.de,Europe/Berlin,de
+89,W. Schnappinger Verkehrsunternehmen,https://www.bahn.de,Europe/Berlin,de
+9,Rhön-Zügle,https://www.bahn.de,Europe/Berlin,de
+90,BayernBahn Betriebs-GmbH,https://www.bahn.de,Europe/Berlin,de
+91,DB Fernverkehr (Codesharing),https://www.bahn.de,Europe/Berlin,de
+92,trilex-express - Die Länderbahn GmbH DLB,https://www.bahn.de,Europe/Berlin,de
+93,Sylt Shuttle Plus,https://www.bahn.de,Europe/Berlin,de
+94,DB Regio Mitte,https://www.bahn.de,Europe/Berlin,de
+95,VBB-Lieferungen Tabellenplaner,https://www.bahn.de,Europe/Berlin,de
+96,metronom,https://www.bahn.de,Europe/Berlin,de
+97,Brohltalbahn,https://www.bahn.de,Europe/Berlin,de
+98,DB Regio AG Nordost,https://www.bahn.de,Europe/Berlin,de
+99,DB Regio AG Mitte Region Südwest,https://www.bahn.de,Europe/Berlin,de
